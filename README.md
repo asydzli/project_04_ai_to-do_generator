@@ -1,49 +1,58 @@
 # Project 04 - AI To-Do Generator
 
-## Deskripsi
+AI To-Do Generator adalah aplikasi Streamlit untuk mengubah target besar menjadi daftar tugas yang lebih kecil, terstruktur, dan mudah dikerjakan. Project ini menggunakan Google Gemini API melalui package `google-genai`.
 
-AI To-Do Generator adalah aplikasi web sederhana yang membantu pengguna membuat daftar tugas otomatis menggunakan Google Gemini AI.
+## Fitur
 
----
+- Input target utama
+- Input konteks tambahan
+- Pilihan estimasi waktu
+- Pilihan tingkat kesulitan
+- Validasi input
+- Error handling saat API gagal
+- Output checklist tugas dengan prioritas
+
+## Teknologi
+
+- Python 3.13+
+- Streamlit
+- Google Gemini API (`google-genai`)
+- python-dotenv
+- VS Code
+- Virtual Environment
 
 ## Cara Menjalankan
 
-Masuk ke folder project.
+1. Buat virtual environment.
 
 ```bash
-cd project_04_ai_todo_generator
+python -m venv venv
 ```
 
-Kemudian jalankan aplikasi.
+2. Aktifkan virtual environment.
+
+```bash
+venv\Scripts\activate
+```
+
+3. Install dependency.
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Buat file `.env` berdasarkan `.env.example`, lalu isi API key Gemini.
+
+```env
+GEMINI_API_KEY=YOUR_API_KEY
+```
+
+5. Jalankan aplikasi.
 
 ```bash
 streamlit run app.py
 ```
 
----
+## Catatan
 
-## Fitur
-
-- Generate To-Do List otomatis
-- Input target
-- Pilihan estimasi waktu
-- Menggunakan Google Gemini AI
-
----
-
-## Skill
-
-- Streamlit
-- Google Gemini API
-- Prompt Engineering
-- AI Productivity
-
----
-
-## Challenge
-
-- Tambahkan prioritas tugas.
-- Download PDF.
-- Copy hasil.
-- Riwayat To-Do List.
-- Checkbox interaktif.
+Jangan upload file `.env` ke repository. File tersebut sudah masuk ke `.gitignore`.
